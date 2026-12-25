@@ -1,1 +1,81 @@
 task_id,subtask_id,fragment,locator,allowlist,blocklist,depends_on
+P0001,,sources/piece-01/score.mei,measure-zones,,,
+P0001,S0001,sources/piece-01/score.mei,measure-zones,,,
+P0002,,sources/piece-01/score.mei,encoding-align,,,P0001
+P0002,S0001,sources/piece-01/score.mei,encoding-align,,,
+P0003,,sources/piece-01/score.mei,segmentation,,,P0002
+P0003,S0001,sources/piece-01/score.mei,segmentation,,,
+P0004,,sources/piece-01/score.mei,repeats,,,P0003
+P0004,S0001,sources/piece-01/score.mei,repeats,,,
+P0005,,sources/piece-01/score.mei,scoredef-mdiv-1,,,P0003
+P0005,S0001,sources/piece-01/score.mei,scoredef-mdiv-1,,,
+P0006,,sources/piece-01/score.mei,scoredef-mdiv-2,,,P0005
+P0006,S0001,sources/piece-01/score.mei,scoredef-mdiv-2,,,
+T0001,,sources/piece-01/score.mei,segment-mdiv-1,,,P0004 P0005
+T0001,S0001,sources/piece-01/score.mei,segment-mdiv-1,,,
+T0002,,sources/piece-01/score.mei,segment-mdiv-2,,,P0004 P0006
+T0002,S0001,sources/piece-01/score.mei,segment-mdiv-2,,,
+P0007,,sources/piece-02/score.mei,measure-zones,,,
+P0007,S0001,sources/piece-02/score.mei,measure-zones,,,
+P0008,,sources/piece-02/score.mei,segmentation,,,P0007
+P0008,S0001,sources/piece-02/score.mei,segmentation,,,
+P0009,,sources/piece-02/score.mei,staff-layout,,,P0008
+P0009,S0001,sources/piece-02/score.mei,staff-layout,,,
+P0010,,sources/piece-02/score.mei,staff-naming,,,P0009
+P0010,S0001,sources/piece-02/score.mei,staff-naming,,,
+P0011,,sources/piece-02/score.mei,repeats,,,P0008
+P0011,S0001,sources/piece-02/score.mei,repeats,,,
+P0012,,sources/piece-02/score.mei,scoredef-mdiv-1,,,P0010
+P0012,S0001,sources/piece-02/score.mei,scoredef-mdiv-1,,,
+P0013,,sources/piece-02/score.mei,scoredef-mdiv-2,,,P0012
+P0013,S0001,sources/piece-02/score.mei,scoredef-mdiv-2,,,
+T0003,,sources/piece-02/score.mei,segment-mdiv-1,,,P0011 P0012
+T0003,S0001,sources/piece-02/score.mei,segment-mdiv-1,,,
+T0004,,sources/piece-02/score.mei,segment-mdiv-2,,,P0011 P0013
+T0004,S0001,sources/piece-02/score.mei,segment-mdiv-2,,,
+P0014,,sources/piece-03/score.mei,measure-zones,,,
+P0014,S0001,sources/piece-03/score.mei,measure-zones,,,
+P0015,,sources/piece-03/score.mei,segmentation,,,P0014
+P0015,S0001,sources/piece-03/score.mei,segmentation,,,
+P0016,,sources/piece-03/score.mei,repeats,,,P0015
+P0016,S0001,sources/piece-03/score.mei,repeats,,,
+P0017,,sources/piece-03/score.mei,scoredef-mdiv-1,,,P0015
+P0017,S0001,sources/piece-03/score.mei,scoredef-mdiv-1,,,
+T0005,,sources/piece-03/score.mei,segment-mdiv-1,,,P0016 P0017
+T0005,S0001,sources/piece-03/score.mei,segment-mdiv-1,,,
+P0018,,sources/piece-04/score.mei,measure-zones,,,
+P0018,S0001,sources/piece-04/score.mei,measure-zones,,,
+P0019,,sources/piece-04/score.mei,segmentation,,,P0018
+P0019,S0001,sources/piece-04/score.mei,segmentation,,,
+P0020,,sources/piece-05/score.mei,measure-zones,,,
+P0020,S0001,sources/piece-05/score.mei,measure-zones,,,
+P0021,,sources/piece-05/score.mei,encoding-align,,,P0020
+P0021,S0001,sources/piece-05/score.mei,encoding-align,,,
+P0022,,sources/piece-05/score.mei,segmentation,,,P0021
+P0022,S0001,sources/piece-05/score.mei,segmentation,,,
+P0023,,sources/piece-06/score.mei,measure-zones,,,
+P0023,S0001,sources/piece-06/score.mei,measure-zones,,,
+P0024,,sources/piece-06/score.mei,segmentation,,,P0023
+P0024,S0001,sources/piece-06/score.mei,segmentation,,,
+P0025,,sources/piece-06/score.mei,staff-layout,,,P0024
+P0025,S0001,sources/piece-06/score.mei,staff-layout,,,
+P0026,,sources/piece-06/score.mei,staff-naming,,,P0025
+P0026,S0001,sources/piece-06/score.mei,staff-naming,,,
+P0027,,sources/piece-07/score.mei,measure-zones,,,
+P0027,S0001,sources/piece-07/score.mei,measure-zones,,,
+P0028,,sources/piece-07/score.mei,segmentation,,,P0027
+P0028,S0001,sources/piece-07/score.mei,segmentation,,,
+P0029,,sources/piece-07/score.mei,staff-layout,,,P0028
+P0029,S0001,sources/piece-07/score.mei,staff-layout,,,
+P0030,,sources/piece-07/score.mei,staff-naming,,,P0029
+P0030,S0001,sources/piece-07/score.mei,staff-naming,,,
+P0031,,sources/piece-07/score.mei,repeats,,,P0028
+P0031,S0001,sources/piece-07/score.mei,repeats,,,
+P0032,,sources/piece-07/score.mei,scoredef-mdiv-1,,,P0030
+P0032,S0001,sources/piece-07/score.mei,scoredef-mdiv-1,,,
+P0033,,sources/piece-07/score.mei,scoredef-mdiv-2,,,P0032
+P0033,S0001,sources/piece-07/score.mei,scoredef-mdiv-2,,,
+T0006,,sources/piece-07/score.mei,segment-mdiv-1,,,P0031 P0032
+T0006,S0001,sources/piece-07/score.mei,segment-mdiv-1,,,
+T0007,,sources/piece-07/score.mei,segment-mdiv-2,,,P0031 P0033
+T0007,S0001,sources/piece-07/score.mei,segment-mdiv-2,,,
