@@ -26,6 +26,9 @@
             <application xml:id="app-uploaded-encoding">
                <name>Uploaded encoding</name>
             </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -90,6 +93,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the score definition (P0006)</p>
+            </changeDesc>
+         </change>
+         <change n="8" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encoding of T0001 accepted.</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -178,6 +189,7 @@
                            <note xml:id="n11" dur="4" oct="2" pname="g"/>
                         </layer>
                      </staff>
+                     <fermata xml:id="f4i1k7q2" staff="1" startid="#n1"/>
                   </measure>
                   <measure xml:id="measure-2" n="2" facs="#zone-1-2">
                      <staff xml:id="u-staff-5" n="1" resp="#app-uploaded-encoding">
