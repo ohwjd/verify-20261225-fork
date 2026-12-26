@@ -69,8 +69,8 @@ P0029,,completed,38179254,2026-12-24T14:40:00.000Z,
 P0029,S0001,completed,,,pass|38179254|2026-12-24T14:45:00.000Z
 P0030,,encoding_required,,,
 P0030,S0001,pending,,,
-P0031,,validation_required,38179254,2026-12-26T09:32:00.815Z,
-P0031,S0001,validation_required,,,
+P0031,,completed,38179254,2026-12-26T09:32:00.815Z,
+P0031,S0001,completed,,,pass|297915765|2026-12-26T09:35:27.915Z
 P0032,,encoding_required,,,
 P0032,S0001,pending,,,
 P0033,,encoding_required,,,
