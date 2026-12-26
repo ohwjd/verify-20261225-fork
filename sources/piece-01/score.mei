@@ -26,6 +26,10 @@
             <application xml:id="app-uploaded-encoding">
                <name>Uploaded encoding</name>
             </application>
+            <application xml:id="aiaozae" startdate="2026-12-26T10:31:15" version="1.8.2" enddate="2026-12-26T10:31:15">
+               <name xml:id="n0h6oy8">mei-friend</name>
+               <p xml:id="pqhfprw2">First edit by mei-friend 1.8.2.</p>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -178,6 +182,7 @@
                            <note xml:id="n11" dur="4" oct="2" pname="g"/>
                         </layer>
                      </staff>
+                     <fermata xml:id="f4i1k7q2" staff="1" startid="#n1"/>
                   </measure>
                   <measure xml:id="measure-2" n="2" facs="#zone-1-2">
                      <staff xml:id="u-staff-5" n="1" resp="#app-uploaded-encoding">
